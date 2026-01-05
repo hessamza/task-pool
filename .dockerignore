@@ -1,0 +1,12 @@
+.git
+.gitignore
+*.md
+*.test
+*.log
+Dockerfile
+.dockerignore
+.vscode
+.idea
+*.swp
+*.swo
+*~
