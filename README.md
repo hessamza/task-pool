@@ -54,6 +54,8 @@ The system can be configured via environment variables or command-line flags:
 | `POOL_SIZE` / `-pool-size` | Maximum pool size (pending tasks) | 10 |
 | `PORT` / `-port` | Server port | 8080 |
 
+**Note:** A `.env.example` file is intentionally omitted as it would be over-engineering for this simple project. With only 3 environment variables that are already documented here and have clear defaults in the code, a separate `.env` file template is unnecessary.
+
 ## Running the Server
 
 ### Local Development
